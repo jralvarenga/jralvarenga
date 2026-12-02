@@ -16,6 +16,11 @@ export type ProfileLink = {
   href: string;
 };
 
+const sideProjects: [ProfileLink, ProfileLink] = [
+  { name: 'treid.app', href: '/projects/treid' },
+  { name: 'Luvid', href: '/projects/luvid' },
+];
+
 const role = currentChapter.role;
 const organization = currentChapter.organization.name;
 
@@ -35,12 +40,9 @@ export const profile = {
   organization,
   headline: t('profile.headline', { params: { role, organization } }),
   /** My own projects, linked to their pages in the projects collection. */
-  sideProjects: [
-    { name: 'treid.app', href: '/projects/treid' },
-    { name: 'Luvid', href: '/projects/luvid' },
-  ] satisfies [ProfileLink, ProfileLink],
+  sideProjects,
   /** The side projects line as plain text, for descriptions and the MCP bio. */
-  sideNote: `${t('profile.sideProjectsIntro')} treid.app ${t('profile.sideProjectsJoin')} Luvid.`,
+  sideNote: `${t('profile.sideProjectsIntro')} ${sideProjects[0].name} ${t('profile.sideProjectsJoin')} ${sideProjects[1].name}.`,
   /** Home-page about blurb. */
   summary: t('profile.summary'),
   aboutLead: t('profile.aboutLead'),
