@@ -129,7 +129,7 @@ There are no tests yet. Verify UI changes on `/ui` and the affected pages with `
 
 ## Deployment
 
-- Branches: `main` is the integration branch; every change reaches it through a pull request. `prod` is the production branch and only receives promotions from `main` through a pull request (merge commit, no squash). Hotfixes branch from `prod`, merge into `prod`, and are merged back into `main`.
+- Branches: `main` is the integration branch; every change reaches it through a pull request. `prod` is the production branch. It normally receives promotions from `main` through a pull request (merge commit, no squash). The exception is a hotfix, which branches from `prod`, merges into `prod` through a pull request, and is then merged back into `main`.
 - Both branches are protected by GitHub rulesets ("Main protection" and "Prod protection"): no deletion or force push, a pull request with one approval, and the `Check and build` status check must pass. Repository admins can bypass.
 - [release.yml](.github/workflows/release.yml) runs its read-only check job (`bun install --frozen-lockfile`, `bun run check`, `bun run build`) on every pull request into `main` or `prod` and on every push to `main`. On pushes to `main` only, a write-scoped Changesets job then opens a "chore: version packages" PR, or creates GitHub releases when that PR is merged.
 - Deploy to Vercel with the Astro framework (the `@astrojs/vercel` adapter emits the Build Output API). Pages stay static; `/mcp` is a serverless function. Set the Vercel Root Directory to `apps/web`, since the adapter writes `.vercel/output` there. Set the Vercel Production Branch to `prod`, so `main` only gets preview deployments.
