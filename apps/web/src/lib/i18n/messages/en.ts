@@ -40,12 +40,12 @@ export const en = {
   profile: {
     greeting: "Hi, I'm",
     title: 'Software Engineer',
-    headline: "I'm a {role} on the development team at {organization}.",
-    featuredWorkIntro: 'Working on different projects like',
-    featuredWorkOutro: 'and many others.',
-    sideNote: 'I also build my own projects on the side.',
+    headline:
+      "I'm a software engineer, currently {role} on the engineering team at {organization}.",
+    sideProjectsIntro: 'Building different projects on the side, like',
+    sideProjectsJoin: 'and',
     summary:
-      'More than six years building web and mobile products, from frontend architecture to APIs, databases, and infrastructure. These days I lead development at Denzo Studios, in El Salvador.',
+      'More than six years building web and mobile products, from frontend architecture to APIs, databases, and infrastructure. These days I lead the software and development team at Denzo Studios.',
     aboutLead: 'Engineer, tech lead, and builder of my own products.',
     aboutRole: 'a fullstack software engineer and {role}',
     aboutBody: {
