@@ -4,6 +4,12 @@ on:
   push:
     branches:
       - main
+  # The check job is the required status check in the main and prod
+  # rulesets, so it also runs on pull requests and promotions.
+  pull_request:
+    branches:
+      - main
+      - prod
 
 permissions: {}
 
@@ -45,6 +51,7 @@ jobs:
   release:
     name: Version or release
     needs: check
+    if: github.event_name == 'push'
     runs-on: ubuntu-latest
     permissions:
       contents: write
