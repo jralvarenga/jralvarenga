@@ -133,7 +133,7 @@ Radius scale (`radius` tokens): `sm` 6px for checkboxes and tags, `md` 8px for b
 
 `/rstack` and `/rstack/<name>`, modeled on skills.sh, without install counts or stars.
 
-- Page header: rendered by `PageLayout`. An optional breadcrumb (`skills / <name>`, `mutedForeground`, 14px), the title in the Display style (Geist Pixel), the subtitle, then a row of 14px facts or links with 14px icons (skill count, GitHub, Source).
+- Page header: rendered by `PageLayout`. An optional breadcrumb (`rstack / <name>`, `mutedForeground`, 14px), the title in the Display style (Geist Pixel), the subtitle, then a row of 14px facts or links with 14px icons (skill count, GitHub, Source).
 - Sections: a label in Geist Mono 14px, uppercase with no extra tracking, over a 1px `border` hairline, 48px apart.
 - Install command: `muted` fill, radius `md`, `$` prompt in `mutedForeground`, Geist Mono 14px, scrolls sideways inside its box on narrow screens, with a ghost icon copy button that shows a check for 1.5s.
 - Skill list: full-width rows split by hairlines, the name in medium weight (underlined on row hover) over a one-line description in Geist Mono 14px `mutedForeground`, cut with an ellipsis.
