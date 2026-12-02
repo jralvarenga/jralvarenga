@@ -161,7 +161,7 @@ type SkillNodeParams = {
   sourceUrl: string;
 };
 
-/** `/skills/<name>`: a SKILL.md, published as a technical article. */
+/** `/rstack/<name>`: a SKILL.md, published as a technical article. */
 export function skillNode(site: URL, skill: SkillNodeParams): JsonLd {
   return {
     '@type': 'TechArticle',

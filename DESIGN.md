@@ -131,9 +131,9 @@ Radius scale (`radius` tokens): `sm` 6px for checkboxes and tags, `md` 8px for b
 
 ## Skills pages
 
-`/skills` and `/skills/<name>`, modeled on skills.sh, without install counts or stars.
+`/rstack` and `/rstack/<name>`, modeled on skills.sh, without install counts or stars.
 
-- Page header: rendered by `PageLayout`. An optional breadcrumb (`skills / <name>`, `mutedForeground`, 14px), the title in the Display style (Geist Pixel), the subtitle, then a row of 14px facts or links with 14px icons (skill count, GitHub, Source).
+- Page header: rendered by `PageLayout`. An optional breadcrumb (`rstack / <name>`, `mutedForeground`, 14px), the title in the Display style (Geist Pixel), the subtitle, then a row of 14px facts or links with 14px icons (skill count, GitHub, Source).
 - Sections: a label in Geist Mono 14px, uppercase with no extra tracking, over a 1px `border` hairline, 48px apart.
 - Install command: `muted` fill, radius `md`, `$` prompt in `mutedForeground`, Geist Mono 14px, scrolls sideways inside its box on narrow screens, with a ghost icon copy button that shows a check for 1.5s.
 - Skill list: full-width rows split by hairlines, the name in medium weight (underlined on row hover) over a one-line description in Geist Mono 14px `mutedForeground`, cut with an ellipsis.
@@ -142,7 +142,7 @@ Radius scale (`radius` tokens): `sm` 6px for checkboxes and tags, `md` 8px for b
 
 ## Projects
 
-Projects are markdown files in [src/content/projects](apps/web/src/content/projects), one per project, with `name`, `summary`, `started` (`YYYY-MM`), `status` (`live` or `building`), `order`, `stack`, `links` (full URLs, or site paths like `/skills`), and optional `parts` in the frontmatter, and the write-up as the body. A part is an app or site the project is made of (luvid has a web app, an iOS app, and a design system), with its own `name`, `summary`, `status`, `stack`, and optional `site` link.
+Projects are markdown files in [src/content/projects](apps/web/src/content/projects), one per project, with `name`, `summary`, `started` (`YYYY-MM`), `status` (`live` or `building`), `order`, `stack`, `links` (full URLs, or site paths like `/rstack`), and optional `parts` in the frontmatter, and the write-up as the body. A part is an app or site the project is made of (luvid has a web app, an iOS app, and a design system), with its own `name`, `summary`, `status`, `stack`, and optional `site` link.
 
 - Social links (GitHub, LinkedIn, and X, from [social.ts](apps/web/src/lib/social.ts)) show as a `MetaList` row under the home intro and in the About page header: icon only, all 16px, each in a 40px touch target with the label as its accessible name, 0.7 opacity on hover. GitHub and X use `currentColor`, so they are black in light mode and white in dark; LinkedIn keeps its brand blue, opening in a new tab.
 - The home page has an ABOUT section between the hero and projects: two `mutedForeground` sentences and a "Read more about me →" link to `/about`.

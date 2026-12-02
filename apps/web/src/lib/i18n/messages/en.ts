@@ -9,8 +9,8 @@ export const en = {
     aboutTitle: 'About · {name}',
     projectsTitle: 'Projects · {name}',
     projectTitle: '{project} · Projects · {name}',
-    skillsTitle: 'Skills · {name}',
-    skillTitle: '{skill} · Skills · {name}',
+    skillsTitle: 'rstack · {name}',
+    skillTitle: '{skill} · rstack · {name}',
     notFoundTitle: 'Not found · {name}',
   },
   nav: {
@@ -19,7 +19,7 @@ export const en = {
     skip: 'Skip to content',
     about: 'About',
     projects: 'Projects',
-    skills: 'Skills',
+    skills: 'rstack',
     breadcrumb: 'Breadcrumb',
   },
   footer: {
@@ -128,11 +128,11 @@ export const en = {
     stack: 'STACK',
   },
   skills: {
-    title: 'Skills',
+    title: 'rstack',
     lead: 'The rules I give coding agents, from how to write code to how to review it.',
     intro:
       'They work with Claude Code, Codex, Cursor, and any agent that supports the Agent Skills format.',
-    crumb: 'skills',
+    crumb: 'rstack',
     installation: 'INSTALLATION',
     list: 'SKILLS',
     empty: 'No skills yet.',
