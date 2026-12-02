@@ -3,7 +3,7 @@ import { installCommand, sourceUrl } from './repo';
 
 /** A skill row as the index page and MCP `list_skills` both need it. */
 export type SkillSummary = {
-  /** Directory name, used as the `/skills/<name>` slug. */
+  /** Directory name, used as the `/rstack/<name>` slug. */
   slug: string;
   /** Frontmatter name, shown on the page. */
   name: string;

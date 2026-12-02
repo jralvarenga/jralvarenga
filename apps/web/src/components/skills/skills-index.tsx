@@ -9,7 +9,7 @@ import { Translation } from '../translation';
 import { Command } from './command';
 
 export interface SkillSummary {
-  /** Directory name, used as the `/skills/<name>` slug. */
+  /** Directory name, used as the `/rstack/<name>` slug. */
   slug: string;
   name: string;
   description: string;
@@ -71,7 +71,7 @@ interface Props {
   skills: SkillSummary[];
 }
 
-/** `/skills`: the install command and one row per skill. */
+/** `/rstack`: the install command and one row per skill. */
 export function SkillsIndex({ skills }: Props) {
   const count = localize(
     skills.length === 1 ? 'skills.countOne' : 'skills.countOther',
@@ -109,7 +109,7 @@ export function SkillsIndex({ skills }: Props) {
             {skills.map((skill) => (
               <li key={skill.name} {...stylex.props(styles.item)}>
                 <a
-                  href={`/skills/${skill.slug}`}
+                  href={`/rstack/${skill.slug}`}
                   {...stylex.props(styles.row, stylex.defaultMarker())}
                 >
                   <span {...stylex.props(styles.name)}>{skill.name}</span>

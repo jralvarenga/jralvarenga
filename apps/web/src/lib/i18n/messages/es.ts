@@ -8,8 +8,8 @@ export const es = {
     aboutTitle: 'Sobre mí · {name}',
     projectsTitle: 'Proyectos · {name}',
     projectTitle: '{project} · Proyectos · {name}',
-    skillsTitle: 'Skills · {name}',
-    skillTitle: '{skill} · Skills · {name}',
+    skillsTitle: 'rstack · {name}',
+    skillTitle: '{skill} · rstack · {name}',
     notFoundTitle: 'No encontrado · {name}',
   },
   nav: {
@@ -18,7 +18,7 @@ export const es = {
     skip: 'Saltar al contenido',
     about: 'Sobre mí',
     projects: 'Proyectos',
-    skills: 'Skills',
+    skills: 'rstack',
     breadcrumb: 'Ruta de navegación',
   },
   footer: {
@@ -127,11 +127,11 @@ export const es = {
     stack: 'STACK',
   },
   skills: {
-    title: 'Skills',
+    title: 'rstack',
     lead: 'Las reglas que les doy a los agentes de código, desde cómo escribir código hasta cómo revisarlo.',
     intro:
       'Funcionan con Claude Code, Codex, Cursor y cualquier agente compatible con el formato Agent Skills.',
-    crumb: 'skills',
+    crumb: 'rstack',
     installation: 'INSTALACIÓN',
     list: 'SKILLS',
     empty: 'Todavía no hay skills.',

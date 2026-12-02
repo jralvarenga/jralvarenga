@@ -23,7 +23,7 @@ const styles = stylex.create({
 });
 
 interface Props {
-  /** Directory name, used as the `/skills/<name>` slug. */
+  /** Directory name, used as the `/rstack/<name>` slug. */
   slug: string;
   name: string;
   description: string;
@@ -34,7 +34,7 @@ interface Props {
 }
 
 /**
- * `/skills/<name>`: description, install command, and the full SKILL.md.
+ * `/rstack/<name>`: description, install command, and the full SKILL.md.
  * Skills come from GitHub in English only, so their text is marked
  * `lang="en"` for screen readers on the Spanish page.
  */
@@ -45,8 +45,8 @@ export function SkillDetail({ slug, name, description, path, body }: Props) {
     <PageLayout
       title={name}
       breadcrumbs={[
-        { href: '/skills', label: localize('skills.crumb') },
-        { href: `/skills/${slug}`, label: name },
+        { href: '/rstack', label: localize('skills.crumb') },
+        { href: `/rstack/${slug}`, label: name },
       ]}
       lead={<span lang="en">{lead}</span>}
       meta={[

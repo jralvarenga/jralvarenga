@@ -49,7 +49,7 @@ export const profile = {
   aboutSkills: {
     before: t('profile.aboutSkills.before'),
     label: t('profile.aboutSkills.label'),
-    href: '/skills',
+    href: '/rstack',
   },
   links: Object.values(social).map(({ label, href }) => ({
     name: label,

@@ -12,7 +12,7 @@ export function NotFoundPage() {
         { label: localize('notFound.home'), href: '/' },
         { label: localize('nav.about'), href: '/about' },
         { label: localize('nav.projects'), href: '/projects' },
-        { label: localize('nav.skills'), href: '/skills' },
+        { label: localize('nav.skills'), href: '/rstack' },
       ]}
     >
       {null}

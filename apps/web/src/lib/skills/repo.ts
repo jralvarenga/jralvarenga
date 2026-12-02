@@ -1,5 +1,5 @@
 /** The GitHub repository the skills pages are built from. */
-export const SKILLS_REPO = 'jralvarenga/skills';
+export const SKILLS_REPO = 'jralvarenga/rstack';
 export const SKILLS_BRANCH = 'main';
 export const SKILLS_REPO_URL = `https://github.com/${SKILLS_REPO}`;
 
@@ -24,7 +24,7 @@ export function resolveSkillHref(href: string, skillPath: string) {
   const base = new URL(skillPath, 'https://repo.local/');
   const url = new URL(href, base);
   const skill = url.pathname.match(/^\/skills\/([^/]+)\/SKILL\.md$/);
-  if (skill) return `/skills/${skill[1]}${url.hash}`;
+  if (skill) return `/rstack/${skill[1]}${url.hash}`;
 
   return sourceUrl(url.pathname.slice(1)) + url.search + url.hash;
 }

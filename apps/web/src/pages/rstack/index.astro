@@ -20,16 +20,16 @@ const site = Astro.site ?? new URL(Astro.url.origin);
   structuredData={[
     collectionPageNode(
       site,
-      { name: 'Skills', path: '/skills', description: pageDescriptions.skills },
+      { name: 'rstack', path: '/rstack', description: pageDescriptions.skills },
       skills.map((skill) => ({
         name: skill.name,
-        path: `/skills/${skill.slug}`,
+        path: `/rstack/${skill.slug}`,
         description: metaDescription(skill.description),
       })),
     ),
     breadcrumbNode(site, [
       { name: 'Home', path: '/' },
-      { name: 'Skills', path: '/skills' },
+      { name: 'rstack', path: '/rstack' },
     ]),
   ]}
 >
