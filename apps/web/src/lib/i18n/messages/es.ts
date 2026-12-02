@@ -44,7 +44,7 @@ export const es = {
     sideProjectsIntro: 'Construyendo distintos proyectos por mi cuenta, como',
     sideProjectsJoin: 'y',
     summary:
-      'Más de seis años construyendo productos web y móviles, desde la arquitectura frontend hasta APIs, bases de datos e infraestructura. Hoy lidero el desarrollo en Denzo Studios, en El Salvador.',
+      'Más de seis años construyendo productos web y móviles, desde la arquitectura frontend hasta APIs, bases de datos e infraestructura. Hoy lidero el equipo de software y desarrollo en Denzo Studios.',
     aboutLead: 'Ingeniero, tech lead y creador de mis propios productos.',
     aboutRole: 'ingeniero de software fullstack y {role}',
     aboutBody: {
