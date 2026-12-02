@@ -45,13 +45,13 @@ export async function getOgPages(): Promise<OgPage[]> {
       description: project.summary,
     })),
     {
-      path: '/skills',
-      title: 'Skills',
+      path: '/rstack',
+      title: 'rstack',
       description: pageDescriptions.skills,
     },
     ...skills.map((skill) => ({
-      path: `/skills/${skill.slug}`,
-      eyebrow: 'Skills',
+      path: `/rstack/${skill.slug}`,
+      eyebrow: 'rstack',
       title: skill.name,
       description: skill.description,
     })),

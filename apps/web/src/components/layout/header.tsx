@@ -22,7 +22,7 @@ interface NavLink {
 const links: NavLink[] = [
   { href: '/about', label: localize('nav.about') },
   { href: '/projects', label: localize('nav.projects') },
-  { href: '/skills', label: localize('nav.skills') },
+  { href: '/rstack', label: localize('nav.skills') },
 ];
 
 /** How far the fade reaches below the header, so the edge has no line. */

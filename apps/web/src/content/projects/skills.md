@@ -10,9 +10,9 @@ stack: [Agent Skills, Claude Code, Codex, Cursor, Changesets]
 links:
 
 - label: Browse skills
-  href: /skills
+  href: /rstack
 - label: GitHub
-  href: https://github.com/jralvarenga/skills
+  href: https://github.com/jralvarenga/rstack
 
 ---
 
@@ -20,4 +20,4 @@ Skills are how I teach coding agents to work the way I do. Each one is a `SKILL.
 
 The same files work in Claude Code, Codex, ChatGPT, Cursor, Grok Build, and any agent that supports the Agent Skills format. The repository ships as a plugin for each of them, and through skills.sh for everything else.
 
-Every skill on this site is read straight from the repository when the site is built, so the [skills pages](/skills) always match what the agents use.
+Every skill on this site is read straight from the repository when the site is built, so the [skills pages](/rstack) always match what the agents use.

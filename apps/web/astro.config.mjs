@@ -63,6 +63,12 @@ export default defineConfig({
   // One URL per page. `/about/` redirects to `/about` on Vercel, so the
   // canonical, the sitemap, and internal links all agree.
   trailingSlash: 'never',
+  // The skills pages moved to `/rstack` when the repository was renamed.
+  // Permanent redirects keep old links and search results working.
+  redirects: {
+    '/skills': { status: 308, destination: '/rstack' },
+    '/skills/[name]': { status: 308, destination: '/rstack/[name]' },
+  },
   // Pages stay static HTML. The Vercel adapter is here so `/mcp` can be a
   // serverless function (`prerender = false`) without flipping the rest of
   // the site to SSR.

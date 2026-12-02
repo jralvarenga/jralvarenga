@@ -16,6 +16,11 @@ export type ProfileLink = {
   href: string;
 };
 
+const sideProjects: [ProfileLink, ProfileLink] = [
+  { name: 'treid.app', href: '/projects/treid' },
+  { name: 'Luvid', href: '/projects/luvid' },
+];
+
 const role = currentChapter.role;
 const organization = currentChapter.organization.name;
 
@@ -28,19 +33,26 @@ const organization = currentChapter.organization.name;
  */
 export const profile = {
   name: 'Rigo Alvarenga',
+  /**
+   * Legal name. Never in the visible copy: only in the places search
+   * engines and assistants read (the `Person` JSON-LD, the about photo's
+   * alt text, the MCP profile, and `/llms.txt`).
+   */
+  fullName: 'Jorge Rigoberto Alvarenga Flores',
+  /** The legal name split the way schema.org `Person` expects it. */
+  givenName: 'Jorge',
+  additionalName: 'Rigoberto',
+  familyName: 'Alvarenga Flores',
   greeting: t('profile.greeting'),
   /** Public title for tab titles, social cards, and search. No employer. */
   title: t('profile.title'),
   location: elSalvador.name,
   organization,
   headline: t('profile.headline', { params: { role, organization } }),
-  featuredWorkIntro: t('profile.featuredWorkIntro'),
-  featuredWork: {
-    name: 'Orvia',
-    href: 'https://orviadx.com',
-  } satisfies ProfileLink,
-  featuredWorkOutro: t('profile.featuredWorkOutro'),
-  sideNote: t('profile.sideNote'),
+  /** My own projects, linked to their pages in the projects collection. */
+  sideProjects,
+  /** The side projects line as plain text, for descriptions and the MCP bio. */
+  sideNote: `${t('profile.sideProjectsIntro')} ${sideProjects[0].name} ${t('profile.sideProjectsJoin')} ${sideProjects[1].name}.`,
   /** Home-page about blurb. */
   summary: t('profile.summary'),
   aboutLead: t('profile.aboutLead'),
@@ -49,7 +61,7 @@ export const profile = {
   aboutSkills: {
     before: t('profile.aboutSkills.before'),
     label: t('profile.aboutSkills.label'),
-    href: '/skills',
+    href: '/rstack',
   },
   links: Object.values(social).map(({ label, href }) => ({
     name: label,

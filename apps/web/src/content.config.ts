@@ -14,7 +14,7 @@ const skills = defineCollection({
 });
 
 const status = z.enum(['live', 'building']);
-/** A full http(s) URL, or a path on this site such as `/skills`. */
+/** A full http(s) URL, or a path on this site such as `/rstack`. */
 const href = z
   .string()
   .min(1)

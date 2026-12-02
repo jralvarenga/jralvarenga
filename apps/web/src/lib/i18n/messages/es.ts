@@ -8,8 +8,8 @@ export const es = {
     aboutTitle: 'Sobre mí · {name}',
     projectsTitle: 'Proyectos · {name}',
     projectTitle: '{project} · Proyectos · {name}',
-    skillsTitle: 'Skills · {name}',
-    skillTitle: '{skill} · Skills · {name}',
+    skillsTitle: 'rstack · {name}',
+    skillTitle: '{skill} · rstack · {name}',
     notFoundTitle: 'No encontrado · {name}',
   },
   nav: {
@@ -18,7 +18,7 @@ export const es = {
     skip: 'Saltar al contenido',
     about: 'Sobre mí',
     projects: 'Proyectos',
-    skills: 'Skills',
+    skills: 'rstack',
     breadcrumb: 'Ruta de navegación',
   },
   footer: {
@@ -39,12 +39,12 @@ export const es = {
   profile: {
     greeting: 'Hola, soy',
     title: 'Ingeniero de software',
-    headline: 'Soy {role} en el equipo de desarrollo de {organization}.',
-    featuredWorkIntro: 'Trabajo en distintos proyectos, como',
-    featuredWorkOutro: 'y muchos otros.',
-    sideNote: 'También construyo mis propios proyectos por mi cuenta.',
+    headline:
+      'Soy ingeniero de software, actualmente {role} en el equipo de software de {organization}.',
+    sideProjectsIntro: 'Construyendo distintos proyectos por mi cuenta, como',
+    sideProjectsJoin: 'y',
     summary:
-      'Más de seis años construyendo productos web y móviles, desde la arquitectura frontend hasta APIs, bases de datos e infraestructura. Hoy lidero el desarrollo en Denzo Studios, en El Salvador.',
+      'Más de seis años construyendo productos web y móviles, desde la arquitectura frontend hasta APIs, bases de datos e infraestructura. Hoy lidero el equipo de software y desarrollo en Denzo Studios.',
     aboutLead: 'Ingeniero, tech lead y creador de mis propios productos.',
     aboutRole: 'ingeniero de software fullstack y {role}',
     aboutBody: {
@@ -127,11 +127,11 @@ export const es = {
     stack: 'STACK',
   },
   skills: {
-    title: 'Skills',
+    title: 'rstack',
     lead: 'Las reglas que les doy a los agentes de código, desde cómo escribir código hasta cómo revisarlo.',
     intro:
       'Funcionan con Claude Code, Codex, Cursor y cualquier agente compatible con el formato Agent Skills.',
-    crumb: 'skills',
+    crumb: 'rstack',
     installation: 'INSTALACIÓN',
     list: 'SKILLS',
     empty: 'Todavía no hay skills.',

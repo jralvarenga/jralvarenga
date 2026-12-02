@@ -14,7 +14,7 @@ import { resolveSkillMarkdown } from '../skills/repo';
 
 const TITLE = `# ${profile.name}`;
 
-const INTRO = `> ${profile.aboutLead} ${profile.title}, based in ${profile.location}.`;
+const INTRO = `> ${profile.aboutLead} ${profile.title}, based in ${profile.location}. Full name: ${profile.fullName}.`;
 
 /** Bullet list of `- [label](href): note` lines, skipping empty notes. */
 function linkList(
@@ -76,7 +76,7 @@ export async function buildLlmsTxt(): Promise<string> {
       })),
     ),
     '',
-    '## Skills',
+    '## rstack',
     '',
     linkList([
       {
@@ -86,7 +86,7 @@ export async function buildLlmsTxt(): Promise<string> {
       },
       ...skills.map((skill) => ({
         label: skill.name,
-        href: `/skills/${skill.slug}`,
+        href: `/rstack/${skill.slug}`,
         note: skill.description,
       })),
     ]),

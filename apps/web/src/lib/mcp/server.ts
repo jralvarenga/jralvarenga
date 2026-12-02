@@ -36,7 +36,7 @@ const skillName = z
   .string()
   .min(1)
   .describe(
-    'Skill directory name from list_skills, matching /skills/<name>, for example code-guidelines',
+    'Skill directory name from list_skills, matching /rstack/<name>, for example code-guidelines',
   );
 
 const readOnly = {
@@ -123,7 +123,7 @@ export function registerMcp(server: McpServer): void {
     {
       title: 'List skills',
       description:
-        'Agent skills from jralvarenga/skills, including each install command.',
+        'Agent skills from jralvarenga/rstack, including each install command.',
       inputSchema: z.object({}),
       ...readOnly,
     },

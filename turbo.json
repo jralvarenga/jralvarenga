@@ -7,7 +7,7 @@
       "inputs": ["$TURBO_DEFAULT$", ".env*"],
       "env": ["SITE_URL", "GOOGLE_SITE_VERIFICATION", "BING_SITE_VERIFICATION"],
       "passThroughEnv": ["GITHUB_TOKEN", "GH_TOKEN"],
-      "outputs": ["dist/**"]
+      "outputs": ["dist/**", ".vercel/output/**"]
     },
     "lint": {
       "dependsOn": ["^lint"]

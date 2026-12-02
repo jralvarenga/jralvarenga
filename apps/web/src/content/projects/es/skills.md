@@ -8,4 +8,4 @@ Las skills son la forma en que les enseño a los agentes de código a trabajar c
 
 Los mismos archivos funcionan en Claude Code, Codex, ChatGPT, Cursor, Grok Build y cualquier agente compatible con el formato Agent Skills. El repositorio se publica como plugin para cada uno de ellos, y a través de skills.sh para todo lo demás.
 
-Cada skill de este sitio se lee directamente del repositorio cuando se construye el sitio, así que las [páginas de skills](/skills) siempre coinciden con lo que usan los agentes.
+Cada skill de este sitio se lee directamente del repositorio cuando se construye el sitio, así que las [páginas de skills](/rstack) siempre coinciden con lo que usan los agentes.
