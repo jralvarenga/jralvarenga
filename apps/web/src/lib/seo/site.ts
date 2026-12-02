@@ -39,7 +39,7 @@ export const DEFAULT_DESCRIPTION = `I'm a fullstack software engineer in ${profi
 /** Copy for the pages whose lead is not already a good description. */
 export const pageDescriptions = {
   home: `I'm a software engineer in ${profile.location}, building web and mobile products from frontend architecture to APIs and infrastructure.`,
-  about: `I'm ${profile.fullName}, Rigo for short, a fullstack software engineer in ${profile.location}. Here's what I have been up to.`,
+  about: `I'm Rigoberto Alvarenga, Rigo for short, a software engineer based in ${profile.location}. Here's what I have been up to.`,
   projects:
     "Products, tools, and libraries I've built, with the stack and status of each.",
   skills:
