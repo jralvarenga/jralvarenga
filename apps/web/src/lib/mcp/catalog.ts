@@ -6,6 +6,7 @@ import {
   type ProjectDetail,
   type ProjectSummary,
 } from '../projects/collection';
+import { ALTERNATE_NAMES } from '../seo/site';
 import {
   getSkill,
   getSkillSummaries,
@@ -28,6 +29,8 @@ export type ExperienceEntry = {
 /** Profile fields an assistant needs, plus the same links the pages show. */
 export type ProfilePayload = {
   name: string;
+  fullName: string;
+  alternateNames: string[];
   title: string;
   location: string;
   organization: string;
@@ -54,6 +57,8 @@ export function getProfile(): ProfilePayload {
   const featured = `${profile.featuredWorkIntro} ${profile.featuredWork.name} ${profile.featuredWorkOutro}`;
   return {
     name: profile.name,
+    fullName: profile.fullName,
+    alternateNames: ALTERNATE_NAMES,
     title: profile.title,
     location: profile.location,
     organization: profile.organization,

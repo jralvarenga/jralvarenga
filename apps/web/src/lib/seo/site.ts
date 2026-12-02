@@ -4,8 +4,24 @@ import { social } from '../social';
 /** Name shown as `og:site_name` and the `WebSite` name in JSON-LD. */
 export const SITE_NAME = profile.name;
 
-/** Other names people search for, used as `alternateName` in JSON-LD. */
-export const ALTERNATE_NAMES = ['Jorge Alvarenga', 'jralvarenga'];
+/**
+ * Other names people search for, used as `alternateName` in JSON-LD: the
+ * legal name and the ways it gets shortened, plus the handle.
+ */
+export const ALTERNATE_NAMES = [
+  profile.fullName,
+  'Jorge Rigoberto Alvarenga',
+  'Jorge Alvarenga Flores',
+  'Jorge Alvarenga',
+  'Jorge Flores',
+  'Jorge R. Alvarenga',
+  'Rigoberto Alvarenga Flores',
+  'Rigoberto Alvarenga',
+  'Rigo Alvarenga Flores',
+  'Rigo Alvarenga',
+  'Rigo',
+  'jralvarenga',
+];
 
 export const LOCALE = 'en_US';
 
@@ -23,7 +39,7 @@ export const DEFAULT_DESCRIPTION = `I'm a fullstack software engineer in ${profi
 /** Copy for the pages whose lead is not already a good description. */
 export const pageDescriptions = {
   home: `I'm a software engineer in ${profile.location}, building web and mobile products from frontend architecture to APIs and infrastructure.`,
-  about: `I'm a fullstack software engineer in ${profile.location}. Here's what I have been up to.`,
+  about: `I'm ${profile.fullName}, Rigo for short, a fullstack software engineer in ${profile.location}. Here's what I have been up to.`,
   projects:
     "Products, tools, and libraries I've built, with the stack and status of each.",
   skills:
