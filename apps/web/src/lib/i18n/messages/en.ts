@@ -40,7 +40,8 @@ export const en = {
   profile: {
     greeting: "Hi, I'm",
     title: 'Software Engineer',
-    headline: "I'm a {role} on the development team at {organization}.",
+    headline:
+      "I'm a software engineer, currently {role} on the engineering team at {organization}.",
     featuredWorkIntro: 'Working on different projects like',
     featuredWorkOutro: 'and many others.',
     sideNote: 'I also build my own projects on the side.',

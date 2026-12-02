@@ -39,7 +39,8 @@ export const es = {
   profile: {
     greeting: 'Hola, soy',
     title: 'Ingeniero de software',
-    headline: 'Soy {role} en el equipo de desarrollo de {organization}.',
+    headline:
+      'Soy ingeniero de software, actualmente {role} en el equipo de ingeniería de {organization}.',
     featuredWorkIntro: 'Trabajo en distintos proyectos, como',
     featuredWorkOutro: 'y muchos otros.',
     sideNote: 'También construyo mis propios proyectos por mi cuenta.',
