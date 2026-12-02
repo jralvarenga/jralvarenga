@@ -68,7 +68,7 @@ export function AboutPage() {
           <Translation value={localize('about.intro.im')} />{' '}
           <img
             src={avatar.src}
-            alt=""
+            alt={profile.fullName}
             width={20}
             height={20}
             {...stylex.props(styles.avatar)}

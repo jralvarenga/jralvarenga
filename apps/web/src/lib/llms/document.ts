@@ -14,7 +14,7 @@ import { resolveSkillMarkdown } from '../skills/repo';
 
 const TITLE = `# ${profile.name}`;
 
-const INTRO = `> ${profile.aboutLead} ${profile.title}, based in ${profile.location}.`;
+const INTRO = `> ${profile.aboutLead} ${profile.title}, based in ${profile.location}. Full name: ${profile.fullName}.`;
 
 /** Bullet list of `- [label](href): note` lines, skipping empty notes. */
 function linkList(

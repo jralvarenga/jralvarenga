@@ -2,10 +2,11 @@ import { elSalvador, toolGroups } from '../about/about';
 import { profile } from '../about/profile';
 import { social } from '../social';
 import {
-  ALTERNATE_NAMES,
   absoluteUrl,
   LOCALE,
+  PERSON_ALTERNATE_NAMES,
   pageDescriptions,
+  SITE_ALTERNATE_NAMES,
   SITE_NAME,
 } from './site';
 
@@ -43,7 +44,10 @@ export function personNode(site: URL, image: string): JsonLd {
     '@type': 'Person',
     '@id': ids(site).person,
     name: profile.name,
-    alternateName: ALTERNATE_NAMES,
+    alternateName: PERSON_ALTERNATE_NAMES,
+    givenName: profile.givenName,
+    additionalName: profile.additionalName,
+    familyName: profile.familyName,
     url: absoluteUrl('/', site),
     image,
     jobTitle: profile.title,
@@ -60,7 +64,7 @@ export function websiteNode(site: URL): JsonLd {
     '@type': 'WebSite',
     '@id': ids(site).website,
     name: SITE_NAME,
-    alternateName: ALTERNATE_NAMES,
+    alternateName: SITE_ALTERNATE_NAMES,
     url: absoluteUrl('/', site),
     inLanguage: LANGUAGE,
     publisher: { '@id': ids(site).person },
