@@ -6,7 +6,7 @@ import {
   type ProjectDetail,
   type ProjectSummary,
 } from '../projects/collection';
-import { ALTERNATE_NAMES } from '../seo/site';
+import { PERSON_ALTERNATE_NAMES } from '../seo/site';
 import {
   getSkill,
   getSkillSummaries,
@@ -58,7 +58,7 @@ export function getProfile(): ProfilePayload {
   return {
     name: profile.name,
     fullName: profile.fullName,
-    alternateNames: ALTERNATE_NAMES,
+    alternateNames: PERSON_ALTERNATE_NAMES,
     title: profile.title,
     location: profile.location,
     organization: profile.organization,

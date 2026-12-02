@@ -5,10 +5,11 @@ import { social } from '../social';
 export const SITE_NAME = profile.name;
 
 /**
- * Other names people search for, used as `alternateName` in JSON-LD: the
- * legal name and the ways it gets shortened, plus the handle.
+ * Other names people search for me by, used as the `Person`'s
+ * `alternateName` in JSON-LD and in the MCP profile: the legal name and the
+ * ways it gets shortened, plus the handle.
  */
-export const ALTERNATE_NAMES = [
+export const PERSON_ALTERNATE_NAMES = [
   profile.fullName,
   'Jorge Rigoberto Alvarenga',
   'Jorge Alvarenga Flores',
@@ -22,6 +23,9 @@ export const ALTERNATE_NAMES = [
   'Rigo',
   'jralvarenga',
 ];
+
+/** Other names for the site itself, the `WebSite`'s `alternateName`. */
+export const SITE_ALTERNATE_NAMES = ['jralvarenga', 'jralvarenga.com'];
 
 export const LOCALE = 'en_US';
 

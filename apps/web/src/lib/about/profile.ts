@@ -29,8 +29,9 @@ const organization = currentChapter.organization.name;
 export const profile = {
   name: 'Rigo Alvarenga',
   /**
-   * Legal name. Only in search-facing places (JSON-LD, the about page's
-   * meta description, its photo's alt text), not in the visible copy.
+   * Legal name. Never in the visible copy: only in the places search
+   * engines and assistants read (the `Person` JSON-LD, the about photo's
+   * alt text, the MCP profile, and `/llms.txt`).
    */
   fullName: 'Jorge Rigoberto Alvarenga Flores',
   /** The legal name split the way schema.org `Person` expects it. */
