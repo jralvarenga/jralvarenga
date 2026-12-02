@@ -34,12 +34,6 @@ export const profile = {
   location: elSalvador.name,
   organization,
   headline: t('profile.headline', { params: { role, organization } }),
-  featuredWorkIntro: t('profile.featuredWorkIntro'),
-  featuredWork: {
-    name: 'Orvia',
-    href: 'https://orviadx.com',
-  } satisfies ProfileLink,
-  featuredWorkOutro: t('profile.featuredWorkOutro'),
   /** My own projects, linked to their pages in the projects collection. */
   sideProjects: [
     { name: 'treid.app', href: '/projects/treid' },

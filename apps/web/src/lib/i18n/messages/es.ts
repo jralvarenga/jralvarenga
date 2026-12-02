@@ -41,8 +41,6 @@ export const es = {
     title: 'Ingeniero de software',
     headline:
       'Soy ingeniero de software, actualmente {role} en el equipo de software de {organization}.',
-    featuredWorkIntro: 'Trabajo en distintos proyectos, como',
-    featuredWorkOutro: 'y muchos otros.',
     sideProjectsIntro: 'Construyendo distintos proyectos por mi cuenta, como',
     sideProjectsJoin: 'y',
     summary:
