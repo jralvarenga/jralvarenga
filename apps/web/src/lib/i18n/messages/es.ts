@@ -40,10 +40,11 @@ export const es = {
     greeting: 'Hola, soy',
     title: 'Ingeniero de software',
     headline:
-      'Soy ingeniero de software, actualmente {role} en el equipo de ingeniería de {organization}.',
+      'Soy ingeniero de software, actualmente {role} en el equipo de software de {organization}.',
     featuredWorkIntro: 'Trabajo en distintos proyectos, como',
     featuredWorkOutro: 'y muchos otros.',
-    sideNote: 'También construyo mis propios proyectos por mi cuenta.',
+    sideProjectsIntro: 'Construyendo distintos proyectos por mi cuenta, como',
+    sideProjectsJoin: 'y',
     summary:
       'Más de seis años construyendo productos web y móviles, desde la arquitectura frontend hasta APIs, bases de datos e infraestructura. Hoy lidero el desarrollo en Denzo Studios, en El Salvador.',
     aboutLead: 'Ingeniero, tech lead y creador de mis propios productos.',

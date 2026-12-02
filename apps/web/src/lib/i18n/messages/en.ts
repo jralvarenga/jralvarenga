@@ -44,7 +44,8 @@ export const en = {
       "I'm a software engineer, currently {role} on the engineering team at {organization}.",
     featuredWorkIntro: 'Working on different projects like',
     featuredWorkOutro: 'and many others.',
-    sideNote: 'I also build my own projects on the side.',
+    sideProjectsIntro: 'Building different projects on the side, like',
+    sideProjectsJoin: 'and',
     summary:
       'More than six years building web and mobile products, from frontend architecture to APIs, databases, and infrastructure. These days I lead development at Denzo Studios, in El Salvador.',
     aboutLead: 'Engineer, tech lead, and builder of my own products.',

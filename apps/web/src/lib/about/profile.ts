@@ -40,7 +40,13 @@ export const profile = {
     href: 'https://orviadx.com',
   } satisfies ProfileLink,
   featuredWorkOutro: t('profile.featuredWorkOutro'),
-  sideNote: t('profile.sideNote'),
+  /** My own projects, linked to their pages in the projects collection. */
+  sideProjects: [
+    { name: 'treid.app', href: '/projects/treid' },
+    { name: 'Luvid', href: '/projects/luvid' },
+  ] satisfies [ProfileLink, ProfileLink],
+  /** The side projects line as plain text, for descriptions and the MCP bio. */
+  sideNote: `${t('profile.sideProjectsIntro')} treid.app ${t('profile.sideProjectsJoin')} Luvid.`,
   /** Home-page about blurb. */
   summary: t('profile.summary'),
   aboutLead: t('profile.aboutLead'),

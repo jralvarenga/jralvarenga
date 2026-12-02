@@ -66,6 +66,7 @@ export function Hero() {
     role: chapterCopy(currentChapter).role,
     organization: organizationName(currentChapter.organization),
   };
+  const [firstSide, secondSide] = profile.sideProjects;
 
   return (
     <section aria-labelledby="hero-title" {...stylex.props(styles.hero)}>
@@ -88,7 +89,10 @@ export function Hero() {
         <Translation value={localize('profile.featuredWorkOutro')} />
       </p>
       <p {...stylex.props(styles.description)}>
-        <Translation value={localize('profile.sideNote')} />
+        <Translation value={localize('profile.sideProjectsIntro')} />{' '}
+        <a href={firstSide.href}>{firstSide.name}</a>{' '}
+        <Translation value={localize('profile.sideProjectsJoin')} />{' '}
+        <a href={secondSide.href}>{secondSide.name}</a>.
       </p>
       <MetaList items={socialLinks} />
     </section>
